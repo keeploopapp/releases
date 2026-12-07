@@ -3,6 +3,21 @@
     <channel>
         <title>Keeploop</title>
         <item>
+            <title>0.27.22</title>
+            <pubDate>Mon, 07 Dec 2026 12:43:56 -0600</pubDate>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>0.27.22</sparkle:shortVersionString>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.22</h3><ul><li>A reply draft with attachments keeps the quoted original in a quote box with its text and links, instead of plain "&gt; " lines. Mail drops the original's own formatting when a file is attached by script, so only replies without attachments keep it.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://keeploop.app/api/update/v0.27.22/Keeploop-0.27.22.dmg" length="45938015" type="application/octet-stream" sparkle:edSignature="2dpIGObvPpKUQZKrrwEpQjPkj1VpjEXC+Jw+X73kmCXIqwUi7BovLhMyDp8331mVpqfo056/tPg4twfGTxZ/Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keeploop.app/api/update/v0.27.22/Keeploop83-82.delta" sparkle:deltaFrom="82" length="78822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ecs2TqNHIy5YidAvkMQl8QW6sBjJoF+Vx/ewxss/n36PxBTRfuKmJuMeve59r4xBOXeZiMVgZ0enovzgt0VCDw=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.22/Keeploop83-81.delta" sparkle:deltaFrom="81" length="833602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tUPm8D5ibCk1OpFOXYWdW4V4Ee7EO3ff1d8zkeVEnrCWfQSYiTndR9O8klhiICxC5NVJV0y/7rDDSwydiTf/Dw=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.22/Keeploop83-80.delta" sparkle:deltaFrom="80" length="1741978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pa2/K6amuTgr+3VM0VqYn9gicl9S591++0MrSMCKewMJExW4u1B9b8xuEvixe0uUs2e5K0MXPglZaLXjrJJBDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.21</title>
             <pubDate>Fri, 04 Dec 2026 16:05:52 -0600</pubDate>
             <sparkle:version>82</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://keeploop.app/api/update/v0.27.20/Keeploop81-80.delta" sparkle:deltaFrom="80" length="1566562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7SEt1urkQ0L6kQbKhHTR5l0mJMfDBkTlQ/yV/gH1Y2kXZxuQgXkX1ULw7i7nbWSnIWfrrC1B4Ss1qDm7/iRgAQ=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.20/Keeploop81-79.delta" sparkle:deltaFrom="79" length="1590650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DBaTgqzuYyVXgk/TMWkCK7eJU0QxaAuFF6Lk8SxtYk4+eXLP+VF4pAFhnvgotn99Dx1v/zcFBSphy/TocVXkBw=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.20/Keeploop81-78.delta" sparkle:deltaFrom="78" length="1611886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3C/XEqjU2JqPJQhz9pxoMHrqO3nienv8y7ACh1izxGgvQiKiFk/4s9SRhDXdqPS5TqMKZk9vUMomjXzoF7fuDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.27.19</title>
-            <pubDate>Fri, 13 Nov 2026 09:00:22 -0600</pubDate>
-            <sparkle:version>80</sparkle:version>
-            <sparkle:shortVersionString>0.27.19</sparkle:shortVersionString>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.19</h3><ul><li>Your AI app can now put real links in the mail it drafts or sends. It writes [text](https://...) in the body and the reader sees a clickable "text" (web and mailto links only). Replies stay in the same thread and quote the earlier messages below, links included. A reply with links leaves off your rich signature.</li></ul>]]></description>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://keeploop.app/api/update/v0.27.19/Keeploop-0.27.19.dmg" length="45861092" type="application/octet-stream" sparkle:edSignature="tnsMRJ6UCSLudCAp4DkVOFOXs6XFhJImNsZstsWrsdJaa0j5gTDqaciOPFgp8PJ8EiqRqxgnRQ+4MlV86wzFBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://keeploop.app/api/update/v0.27.19/Keeploop80-79.delta" sparkle:deltaFrom="79" length="88394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YvFn8HlUng9E4e3kmdaxo4xWz47bAg2XF3RJ6+3GcYzsK5CYq7+yPK/I47yAoJKTvXGNT4mpTCskzP51x6iIAg=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.19/Keeploop80-78.delta" sparkle:deltaFrom="78" length="474078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a9jM8LjBh/kRjulpKarsNuWFBf0t73eaUed13Au6b6r/oyuguc4mp9jAaiYcO/kJcCsPDob+qmOcbIUbvNNuCA=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.19/Keeploop80-77.delta" sparkle:deltaFrom="77" length="519466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1AN4BjPT6LhJddm+xa3KognVzbkzSkGYR87ms8gGnBmgj1umr9tFtq85nV3FArr8seJYlw7ctI+e2ijFeUULAA=="/>
             </sparkle:deltas>
         </item>
         <item>
