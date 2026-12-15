@@ -3,6 +3,21 @@
     <channel>
         <title>Keeploop</title>
         <item>
+            <title>0.27.28</title>
+            <pubDate>Tue, 15 Dec 2026 00:50:50 -0600</pubDate>
+            <sparkle:version>89</sparkle:version>
+            <sparkle:shortVersionString>0.27.28</sparkle:shortVersionString>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.28</h3><ul><li>macOS 27.3 changed how Full Disk Access is given. On 27.3 or later Keeploop is no longer in the Full Disk Access list until you add it, so setup now says to click +, add Keeploop and choose Bypass System Protections (Choose Folders only covers the folders you pick), then press OK on each warning and Quit Now. The helper beside System Settings says the same, without the old drag icon. Earlier macOS versions are unchanged.</li><li>If you already gave Keeploop Full Disk Access, upgrading to macOS 27.3 keeps it; nothing to do.</li><li>When an AI app hits a Full Disk Access error, Keeploop's hint now gives the steps for your macOS version.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop-0.27.28.dmg" length="45906347" type="application/octet-stream" sparkle:edSignature="CL9fpRD8va3aWXbfWkvjWKM6hkbRIlOomFMfp6yRVrxT7iTcCYuhY15u2hbvQ99PdkuGIEqU4LGcvcXT7QHJCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-88.delta" sparkle:deltaFrom="88" length="733738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bnaQgMlb/uaF1QfFb4WI7hpkc9uC3sYmFrpFT8cUVIKU7yO3n8AE3wk/junGP4zzZB9p8N8oQ78LI5Np69LyCA=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-87.delta" sparkle:deltaFrom="87" length="757034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l8qS2JTsdvzLiTW2GULN1RdZ6JRJUPDFml9LjM39gE4BOnOZQ5VMS4d37p/2Ab33LCBvCCp5W/zU0dVb/sv9CQ=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-86.delta" sparkle:deltaFrom="86" length="3273606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7pkipZqVBRXIAdscCsGreuEUq1Ufk3Q8Y/SnLBGBiIvXRDZoO5QKx8wj3wOK7rPkMFaZ1CJl9SRQGwN48p03AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.27</title>
             <pubDate>Mon, 14 Dec 2026 20:57:28 -0600</pubDate>
             <sparkle:version>88</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://keeploop.app/api/update/v0.27.26/Keeploop87-86.delta" sparkle:deltaFrom="86" length="3168418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zLXRRxpStCgR5UMarfBqcdeCNLfRx1SJssI7CW7rDtfJyAQ+QP4fPiMJlIsp8zKsHXSSwIkghokJeFVL8MyvBg=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.26/Keeploop87-85.delta" sparkle:deltaFrom="85" length="3273130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+J28yT45diHSSibs7irfqNO2TJxv8oU65PHa6kK7rsqF1dmgID0mon7cI46wgHPXrV68J465QLV5z7sEULODBA=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.26/Keeploop87-84.delta" sparkle:deltaFrom="84" length="3279430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ttREL2PDNBpgT2vGPD18VG2MgW/KeqXBZuHv/tUrt7E7nPAHqhDRHEqj1fSgVPUtFZ3T5s6krdY1cDalNaSAAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.27.25</title>
-            <pubDate>Tue, 08 Dec 2026 22:16:53 -0600</pubDate>
-            <sparkle:version>86</sparkle:version>
-            <sparkle:shortVersionString>0.27.25</sparkle:shortVersionString>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.25</h3><ul><li>On a fresh install, Keeploop counts five setup steps anonymously (opened, ready, Welcome done, Full Disk Access granted, an AI app connected), each at most once, with the app version only. The Welcome page and the Privacy Policy say so, and the Settings footer now reads "No ads or tracking."</li><li>The License pane's "What Pro unlocks" list now includes Remote access.</li></ul>]]></description>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop-0.27.25.dmg" length="45986816" type="application/octet-stream" sparkle:edSignature="kTCLbB/UeWnyYOnMA0PGoWyQYhhaLYi5hsvidHHlIKHfcCg+FCzjuS+gvzim+l602/CSI40Kp+8VmLj2pB84BA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-85.delta" sparkle:deltaFrom="85" length="777290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yl+Bjoo16enWbRo0B0XDDb48eoyilvHb0tp4loV4SKFzAAFdOWy/IDvch6xxlYNIseh9oLQ6iteu984hteR+Dw=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-84.delta" sparkle:deltaFrom="84" length="782642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QXPu/2udqa/E+CkaCzMlKh08FseWbA4pOqOVpwQAaavln3jLEJDF3XFO/2CpiEvQmVTBYdnjbw3sqqio/nvpCQ=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-83.delta" sparkle:deltaFrom="83" length="801622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5ZIVcGj8ZxIl5iZrvR1aXtR1X+Zh/W39+3BmeBCrwS9Tcc81RXo7DEBQWHpcedhW8ysCoWFhUa89ULy6CYHFAg=="/>
             </sparkle:deltas>
         </item>
         <item>
