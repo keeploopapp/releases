@@ -3,6 +3,21 @@
     <channel>
         <title>Keeploop</title>
         <item>
+            <title>0.27.27</title>
+            <pubDate>Mon, 14 Dec 2026 20:57:28 -0600</pubDate>
+            <sparkle:version>88</sparkle:version>
+            <sparkle:shortVersionString>0.27.27</sparkle:shortVersionString>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.27</h3><ul><li>Older photos and files in Messages that are still in iCloud (Messages in iCloud) no longer read as "still downloading". Messages downloads those only when they are clicked, so read_message_attachment now says so, and tells the AI app which conversation, sender and date to point you to so you can scroll back and click Download.</li><li>read_message_attachment can scroll the open Messages app to that exact message in the background (open_in_messages) and wait for the file to arrive (wait_seconds, up to 2 minutes, 40 seconds over Remote). Keeploop never opens Messages itself and never clicks for you.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop-0.27.27.dmg" length="45908974" type="application/octet-stream" sparkle:edSignature="3rq4NtdzvWodnzaYBULsVPH/rvXU80lUHvJV5KoKmT1Yorp8DlQXgK6PKL6qJPQ5S+/yVLc+p/fJwCggulaBCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-87.delta" sparkle:deltaFrom="87" length="88758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vg1CISPl+nMD57QLe8p1zm1Uwbe2eaZSWDfft3wZCJpEQQaMleamRoqAZBBBaQNRMRbSni5yFS+u/LZgYK4JCg=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-86.delta" sparkle:deltaFrom="86" length="3178918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5kP1G1C9yTzhV0kJUdYYUp1hIBS5QBVFhO+PQcMXyeazmF3rxhSez3cj4S21wx2/9jRmEo9pDiWEus74oZ29AQ=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-85.delta" sparkle:deltaFrom="85" length="3283862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IsST4JQS9NbLHi8jR6eGJugSiE/P0d/k0i4vffGbKn9BOIdo/MeKF78nsSNZGn/VgYW8GwTKFRw2+porowZ3Cw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.26</title>
             <pubDate>Sat, 12 Dec 2026 16:41:24 -0600</pubDate>
             <sparkle:version>87</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-85.delta" sparkle:deltaFrom="85" length="777290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yl+Bjoo16enWbRo0B0XDDb48eoyilvHb0tp4loV4SKFzAAFdOWy/IDvch6xxlYNIseh9oLQ6iteu984hteR+Dw=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-84.delta" sparkle:deltaFrom="84" length="782642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QXPu/2udqa/E+CkaCzMlKh08FseWbA4pOqOVpwQAaavln3jLEJDF3XFO/2CpiEvQmVTBYdnjbw3sqqio/nvpCQ=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.25/Keeploop86-83.delta" sparkle:deltaFrom="83" length="801622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5ZIVcGj8ZxIl5iZrvR1aXtR1X+Zh/W39+3BmeBCrwS9Tcc81RXo7DEBQWHpcedhW8ysCoWFhUa89ULy6CYHFAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.27.24</title>
-            <pubDate>Tue, 08 Dec 2026 20:58:23 -0600</pubDate>
-            <sparkle:version>85</sparkle:version>
-            <sparkle:shortVersionString>0.27.24</sparkle:shortVersionString>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.24</h3><ul><li>A new email draft with several attachments keeps all of them. Mail could save the draft before it had taken in the last file, so one attachment went missing and Keeploop reported it dropped. Keeploop now gives Mail a moment to take every file in before saving, for replies too.</li><li>Keeploop no longer mistakes another draft that Mail re-saves in the background for the one it just made.</li></ul>]]></description>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://keeploop.app/api/update/v0.27.24/Keeploop-0.27.24.dmg" length="45956177" type="application/octet-stream" sparkle:edSignature="G/7+PzyCWA1OfA8RNGEGkx2BKg0708i6WfHj3Rkeookr+IWpBjVS1wLylKIp6ImS/hgSlhrD8rX5U9PnCAEpBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://keeploop.app/api/update/v0.27.24/Keeploop85-84.delta" sparkle:deltaFrom="84" length="67318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vJ9NJEQj5vxmwdALQrZR3j87qQnwkT+wA6XBTmYTXs9wAK8OtNG9fQTMIRqTZ12d2NIEhBHdrSEpI5hzrrrgDQ=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.24/Keeploop85-83.delta" sparkle:deltaFrom="83" length="84794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EwjLvPR7IRkkx+/ze1kTu+AKahaA+/rmvpSQG2Hgf+7VNrrQiZti20/I4KNOAcIENmJWTznhD14evKOK643NAw=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.24/Keeploop85-82.delta" sparkle:deltaFrom="82" length="95242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QSIbb4wLZxeejUMD3++hkVYAaiezhFwFpm5BNmT50P4PC1xHaZCBYJEDAwvOwAxmqqynaYdGLdCmacWL15S/DA=="/>
             </sparkle:deltas>
         </item>
         <item>
