@@ -3,6 +3,21 @@
     <channel>
         <title>Keeploop</title>
         <item>
+            <title>0.27.30</title>
+            <pubDate>Fri, 18 Dec 2026 11:38:18 -0600</pubDate>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>0.27.30</sparkle:shortVersionString>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.30</h3><ul><li>On macOS 27.3 or later you can now allow only some folders instead of Full Disk Access. In the Full Disk Access step or Settings &gt; Sources, choose Only some folders and pick Mail, Messages, Calls or Notes; Keeploop opens Files &amp; Folders and names one folder at a time. Texts and calls then show phone numbers instead of names. Voicemail, WhatsApp and notification history still need Full Disk Access.</li><li>Settings and check_permissions now show access for each source on its own, and an access error names what that source needs.</li><li>Searching mail up to a date now includes that whole day. A date without a time means that day in your Mac's time zone, in every search that takes a date.</li><li>get_email now returns text typed after a picture or file in the middle of an email. It used to stop at the first one.</li><li>Drafts now go to exactly the addresses Keeploop checked against your permissions. A specially written address could pass the check as one person and be drafted to another.</li><li>Removing a Remote app now also stops the alerts it had subscribed to. Until now a removed app could keep receiving the sender, subject and first lines of new mail until its access expired.</li><li>When an AI app asks to change where alerts go, the approval sheet now shows which field changes. It could look as if nothing changed.</li><li>An AI app can no longer label a Block rule in a way that made Keeploop drop the rule later.</li><li>Turning off "Send alerts to Slack", or unlinking Slack, is now saved even when no alert type is chosen.</li><li>One source that cannot be read no longer stops monitors for the others, and a monitor whose agent was cut off by a restart works again.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop-0.27.30.dmg" length="46047080" type="application/octet-stream" sparkle:edSignature="KiSEylTQ/UzOXgpMIy5P3tktkgwbl8ivxp+9ag8HCSm6MgVaejjRNUwlcNCQmdDCFClj3FvvT+Q5xTbjFv4qBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-90.delta" sparkle:deltaFrom="90" length="974894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IHkBUyMfePvyRzOJE7wWshTiXv4QuQmp2RGItRDSlUeT6NmJ3UsPgRNiE/mCDUDtPkbg+Ng8QwoxzHuhGZb5Bw=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-89.delta" sparkle:deltaFrom="89" length="1061786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jEoEjyNIYLXtBa9guHK8trVVeOufHr7WuR3bgECtEM1+Kpeh/YwlWWRBBnULG/P3ZyD15pTxHPKTbHz0xSLwCg=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-88.delta" sparkle:deltaFrom="88" length="1087754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="biILjSj76rUHp0nRY1fOZq34Y5F2wt1b113fhPwlNwzWcw2HUhXWtQ5yDZDM7kzjBvGQAyszNcJ8w7XeFxprDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.29</title>
             <pubDate>Wed, 16 Dec 2026 19:39:45 -0600</pubDate>
             <sparkle:version>90</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-88.delta" sparkle:deltaFrom="88" length="733738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bnaQgMlb/uaF1QfFb4WI7hpkc9uC3sYmFrpFT8cUVIKU7yO3n8AE3wk/junGP4zzZB9p8N8oQ78LI5Np69LyCA=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-87.delta" sparkle:deltaFrom="87" length="757034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l8qS2JTsdvzLiTW2GULN1RdZ6JRJUPDFml9LjM39gE4BOnOZQ5VMS4d37p/2Ab33LCBvCCp5W/zU0dVb/sv9CQ=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.28/Keeploop89-86.delta" sparkle:deltaFrom="86" length="3273606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7pkipZqVBRXIAdscCsGreuEUq1Ufk3Q8Y/SnLBGBiIvXRDZoO5QKx8wj3wOK7rPkMFaZ1CJl9SRQGwN48p03AQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.27.27</title>
-            <pubDate>Mon, 14 Dec 2026 20:57:28 -0600</pubDate>
-            <sparkle:version>88</sparkle:version>
-            <sparkle:shortVersionString>0.27.27</sparkle:shortVersionString>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.27</h3><ul><li>Older photos and files in Messages that are still in iCloud (Messages in iCloud) no longer read as "still downloading". Messages downloads those only when they are clicked, so read_message_attachment now says so, and tells the AI app which conversation, sender and date to point you to so you can scroll back and click Download.</li><li>read_message_attachment can scroll the open Messages app to that exact message in the background (open_in_messages) and wait for the file to arrive (wait_seconds, up to 2 minutes, 40 seconds over Remote). Keeploop never opens Messages itself and never clicks for you.</li></ul>]]></description>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop-0.27.27.dmg" length="45908974" type="application/octet-stream" sparkle:edSignature="3rq4NtdzvWodnzaYBULsVPH/rvXU80lUHvJV5KoKmT1Yorp8DlQXgK6PKL6qJPQ5S+/yVLc+p/fJwCggulaBCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-87.delta" sparkle:deltaFrom="87" length="88758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vg1CISPl+nMD57QLe8p1zm1Uwbe2eaZSWDfft3wZCJpEQQaMleamRoqAZBBBaQNRMRbSni5yFS+u/LZgYK4JCg=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-86.delta" sparkle:deltaFrom="86" length="3178918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5kP1G1C9yTzhV0kJUdYYUp1hIBS5QBVFhO+PQcMXyeazmF3rxhSez3cj4S21wx2/9jRmEo9pDiWEus74oZ29AQ=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.27/Keeploop88-85.delta" sparkle:deltaFrom="85" length="3283862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IsST4JQS9NbLHi8jR6eGJugSiE/P0d/k0i4vffGbKn9BOIdo/MeKF78nsSNZGn/VgYW8GwTKFRw2+porowZ3Cw=="/>
             </sparkle:deltas>
         </item>
         <item>
