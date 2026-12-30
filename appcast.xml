@@ -3,6 +3,21 @@
     <channel>
         <title>Keeploop</title>
         <item>
+            <title>0.27.32</title>
+            <pubDate>Wed, 30 Dec 2026 07:49:13 -0600</pubDate>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>0.27.32</sparkle:shortVersionString>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.32</h3><ul><li>Your AI apps can now use the smart mailboxes you made in Apple Mail: list them with their rules and unread counts, search inside one, or get an alert when new mail lands in one.</li><li>With Pro and Mail set to Read and write, an AI app on this Mac can also create a smart mailbox or change one you have. Keeploop asks you first unless you change that in Settings &gt; Permissions, and it keeps a copy of the earlier version. It cannot delete one, and web and phone AI apps cannot list or change them.</li><li>If a smart mailbox has a condition Keeploop cannot match exactly, it says so instead of guessing. If one you watch is deleted or gets such a condition, you get a notification and the monitor waits.</li><li>Several mail searches at the same moment no longer mix up each other's results. Before, one could come back empty, doubled or with an error.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://keeploop.app/api/update/v0.27.32/Keeploop-0.27.32.dmg" length="46108982" type="application/octet-stream" sparkle:edSignature="BUV6v4Bok0aodQ9Mo+ddmq8cTa2gCM8Dv4coa1WyW+nGw+sFQQ65xdN27BGPj51URmpSZ5idQDizqPI9mWkTBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keeploop.app/api/update/v0.27.32/Keeploop94-93.delta" sparkle:deltaFrom="93" length="422842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ct//WhB+Z2vx4l5ORIj+3Oo4aqKCkPrNJ987+Rz3ukZ8FDijxN6rQi9VHfY3Z9LZRvf/iAX2INxJeCzpUG3kCQ=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.32/Keeploop94-92.delta" sparkle:deltaFrom="92" length="999986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p1XndryFku4gXVSDukKj24nDF+Yqr1zmxiROca6Z5fGGEZX8KCNuP/RUhuPN94LUrpbKA+Warls/B8fin+nHDA=="/>
+                <enclosure url="https://keeploop.app/api/update/v0.27.32/Keeploop94-90.delta" sparkle:deltaFrom="90" length="1355134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QXbpqAUYw69yIBAYxHVv9JvR/qyXUxhnalHH/LDDeS9HpH5hSbfZTmXQ44L7QTRHoYjbW97XVtYfTfFLwMrlAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.31</title>
             <pubDate>Tue, 29 Dec 2026 22:00:04 -0600</pubDate>
             <sparkle:version>93</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-90.delta" sparkle:deltaFrom="90" length="974894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IHkBUyMfePvyRzOJE7wWshTiXv4QuQmp2RGItRDSlUeT6NmJ3UsPgRNiE/mCDUDtPkbg+Ng8QwoxzHuhGZb5Bw=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-89.delta" sparkle:deltaFrom="89" length="1061786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jEoEjyNIYLXtBa9guHK8trVVeOufHr7WuR3bgECtEM1+Kpeh/YwlWWRBBnULG/P3ZyD15pTxHPKTbHz0xSLwCg=="/>
                 <enclosure url="https://keeploop.app/api/update/v0.27.30/Keeploop92-88.delta" sparkle:deltaFrom="88" length="1087754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="biILjSj76rUHp0nRY1fOZq34Y5F2wt1b113fhPwlNwzWcw2HUhXWtQ5yDZDM7kzjBvGQAyszNcJ8w7XeFxprDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.27.29</title>
-            <pubDate>Wed, 16 Dec 2026 19:39:45 -0600</pubDate>
-            <sparkle:version>90</sparkle:version>
-            <sparkle:shortVersionString>0.27.29</sparkle:shortVersionString>
-            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#1d1d1f;margin:0;padding:2px 4px}h3{font-size:13px;font-weight:600;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:0 0 4px}code{font:12px ui-monospace,Menlo,monospace}@media (prefers-color-scheme: dark){body{color:#f5f5f7}}</style><h3>What's new in Keeploop 0.27.29</h3><ul><li>Settings &gt; License now checks the license key you enter before saving it. A key that is not valid says so, and the license or trial you already have stays as it was.</li><li>If you paste a redeem code (KL-XXXX-XXXX) where the license key goes, Keeploop says it is a code and shows a Redeem button that opens keeploop.app/redeem.</li><li>If an earlier version saved a code or an invalid key, the License page now says so and what to do next. Nothing is removed.</li></ul>]]></description>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://keeploop.app/api/update/v0.27.29/Keeploop-0.27.29.dmg" length="45944007" type="application/octet-stream" sparkle:edSignature="Pvzx1ceEfTIKMtLZ9enFkAxRu4zgG3H11ltd+kcOiXGhb1n4OfW6p+zzbyiSzvRFtH8YRsLa0DU6jKZtJHrmAg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://keeploop.app/api/update/v0.27.29/Keeploop90-89.delta" sparkle:deltaFrom="89" length="744714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XVq7PXZy5dQwWCaW4bSif/h65NVlo4J6NLLIixVm0i2dbWWFGMDBGmydpRyi3KhwIincruy8pp0zDCF/hNGtAA=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.29/Keeploop90-88.delta" sparkle:deltaFrom="88" length="852814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TpZ4rhsu/QtgkAYNEvykiCVmRy1+jSIPfwKxupw2YAxznBlHPeyyfro9ypDYGppx3XrrpkmmzPSyVOxMg9QMDw=="/>
-                <enclosure url="https://keeploop.app/api/update/v0.27.29/Keeploop90-87.delta" sparkle:deltaFrom="87" length="874378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VxKieUXh1iCj6tZc586ywI8tjdz7EB56MonC3/d4AT8agpO11YopQ5WqwD4oDCxjnZOTrGuqy4X1xfQtdRIdBg=="/>
             </sparkle:deltas>
         </item>
         <item>
